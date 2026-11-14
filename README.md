@@ -1,3 +1,9 @@
+<p align="center">
+  <a href="https://astrona.io/courses/perses">
+    <img src="https://astrona.io/courses/perses/domains/ATS108.svg" alt="ATS108: Dashboard-as-Code With CUE & Go, part of the Perses course on Astrona" width="100%">
+  </a>
+</p>
+
 # ATS108 — Dashboard-as-Code With CUE & Go (Perses)
 
 Course material for the **Dashboard-as-Code With CUE & Go** domain of the
