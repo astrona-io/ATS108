@@ -43,6 +43,8 @@ github.com/perses/plugins/prometheus v0.58.0 h1:9bJYloepRXUcFzPf30/bt6jU8Nj4CCPK
 github.com/perses/plugins/prometheus v0.58.0/go.mod h1:oBDxlUgQvrSRVPqFIG8+nMLDticPrUdrj8y0YnZDyp0=
 github.com/perses/plugins/prometheus v0.59.1 h1:BWTyfkJQK3eUn9LOOAjfmR2r2m0p5Vi/z4WICH6DRrQ=
 github.com/perses/plugins/prometheus v0.59.1/go.mod h1:4GOl9brt9mAWIuAUp5L+pQKVCfuIFJGlDraQEOPPyxs=
+github.com/perses/plugins/prometheus v0.59.2 h1:CtZrlSycj5cnRbHCsnTRYgmkrINe6WrS6YsPjPJ3/nQ=
+github.com/perses/plugins/prometheus v0.59.2/go.mod h1:4GOl9brt9mAWIuAUp5L+pQKVCfuIFJGlDraQEOPPyxs=
 github.com/perses/plugins/statchart v0.13.0 h1:NYbgu55/tFwdJklp1loMxF7NyAIzlw/zo+Zu4qjGJNg=
 github.com/perses/plugins/statchart v0.13.0/go.mod h1:biCyn2nkygrzgWCczfajjZCjtzWCZ1zzlf1C+oE+vTs=
 github.com/perses/plugins/statchart v0.15.1 h1:rb5Lfk/av0elfQPD2PSXrLYOFzE1qJeosDcoZcn+2qs=
