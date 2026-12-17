@@ -39,6 +39,8 @@ github.com/perses/perses v0.55.0-rc.1 h1:qM48LcGi8jZ9TWUH1xduM5PqID1XN9e7AbhlayV
 github.com/perses/perses v0.55.0-rc.1/go.mod h1:+HQNAtHCNJ8YhaXYdmMvidq3rQHw46OuqbNqKasIocY=
 github.com/perses/perses v0.55.1 h1:FuXS5KB1gT4OGx/GJS7u/UVhZ1aGqVlDRSjIzEaYXcY=
 github.com/perses/perses v0.55.1/go.mod h1:/8Ow2NFrG3ViGK0KgTau6L9a1WVLpB293oQ5x5Bhe50=
+github.com/perses/perses v0.55.2 h1:hs9oGtxvPAV4nkkexgdswTUl6m74ARIFE/ZPHxKUwZc=
+github.com/perses/perses v0.55.2/go.mod h1:gsF86snWFgWGwn/acOTw/BQdmXPyPimGWB09iHOesRU=
 github.com/perses/plugins/prometheus v0.58.0 h1:9bJYloepRXUcFzPf30/bt6jU8Nj4CCPKNWPtOW8gvM4=
 github.com/perses/plugins/prometheus v0.58.0/go.mod h1:oBDxlUgQvrSRVPqFIG8+nMLDticPrUdrj8y0YnZDyp0=
 github.com/perses/plugins/prometheus v0.59.1 h1:BWTyfkJQK3eUn9LOOAjfmR2r2m0p5Vi/z4WICH6DRrQ=
